@@ -1,0 +1,1 @@
+{"name":"sunbreak-city","private":true,"type":"module","scripts":{"test":"node test.cjs","start":"npx --yes serve dist"}}
